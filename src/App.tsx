@@ -45,7 +45,7 @@ const PROJECTS: Project[] = [
       'Dual React 19 interfaces: an engineering observability console and a multi-agent arXiv research digest.',
     ],
     stack: ['Python', 'FastAPI', 'Pydantic AI', 'Anthropic SDK', 'OpenTelemetry', 'React 19', 'TypeScript', 'Recharts'],
-    repoUrl: 'https://github.com',
+    repoUrl: 'https://github.com/drift-aware-agents-p05',
     videoSrc: '/demos/demo_p05.mp4',
   },
   {
@@ -93,7 +93,7 @@ const PROJECTS: Project[] = [
       'Interactive React graph explorer paired with FastAPI backend and benchmarked golden-query evaluation.',
     ],
     stack: ['LightRAG', 'Python', 'FastAPI', 'React', 'TypeScript', 'Vector + Graph RAG', 'OpenRouter'],
-    repoUrl: 'https://github.com',
+    repoUrl: 'https://github.com/graphrag-investigation-p02',
     videoSrc: '/demos/demo_p02.mp4',
   },
   {
@@ -109,7 +109,7 @@ const PROJECTS: Project[] = [
       'Interactive Streamlit analytics UI streaming live reasoning traces and query results.',
     ],
     stack: ['LangGraph', 'Python', 'SQLite', 'Streamlit', 'Prompt Engineering', 'LLMs'],
-    repoUrl: 'https://github.com',
+    repoUrl: 'https://github.com/sql-data-analyst-p01',
     videoSrc: '/demos/demo_p01.mp4',
   },
 ];
@@ -307,7 +307,7 @@ export default function App() {
               </a>
 
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/"
                 target="_blank"
                 rel="noreferrer"
                 className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-sm font-medium transition ${
@@ -658,5 +658,6 @@ export default function App() {
     </div>
   );
 }
+
 
 
